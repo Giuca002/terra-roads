@@ -1,0 +1,8 @@
+schema-version: 1
+contributors:
+  - Giuca002
+id: terra-roads
+version: 0.1.0
+entrypoints:
+  - "me.giuca002.ExampleEntryPoint"
+license: MIT License
